@@ -1,0 +1,58 @@
+//
+// !!! WARNING !!! AUTO-GENERATED FILE!
+// PLEASE DO NOT MODIFY IT AND USE "platformio.ini":
+// https://docs.platformio.org/page/projectconf/section_env_build.html#build-flags
+//
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "/home/krish-agarwal/MLfinal/include",
+                "/home/krish-agarwal/MLfinal/src",
+                "/home/krish-agarwal/MLfinal/.pio/libdeps/uno/MPU6050/src",
+                "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
+                "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/cores/arduino",
+                "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/variants/standard",
+                "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
+                "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/libraries/HID/src",
+                "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
+                "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
+                ""
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true,
+                "path": [
+                    "/home/krish-agarwal/MLfinal/include",
+                    "/home/krish-agarwal/MLfinal/src",
+                    "/home/krish-agarwal/MLfinal/.pio/libdeps/uno/MPU6050/src",
+                    "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
+                    "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/cores/arduino",
+                    "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/variants/standard",
+                    "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
+                    "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/libraries/HID/src",
+                    "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
+                    "/home/krish-agarwal/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
+                    ""
+                ]
+            },
+            "defines": [
+                "PLATFORMIO=60118",
+                "ARDUINO_AVR_UNO",
+                "F_CPU=16000000L",
+                "ARDUINO_ARCH_AVR",
+                "ARDUINO=10808",
+                "__AVR_ATmega328P__",
+                ""
+            ],
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++11",
+            "compilerPath": "/home/krish-agarwal/.platformio/packages/toolchain-atmelavr/bin/avr-gcc",
+            "compilerArgs": [
+                "-mmcu=atmega328p",
+                ""
+            ]
+        }
+    ],
+    "version": 4
+}
